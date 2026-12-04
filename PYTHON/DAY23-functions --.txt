@@ -1,0 +1,54 @@
+functions :-- 
+
+predefined 
+userdefined  :-- the functions which are created by user 
+>>>def function_name():
+	#block of code 
+call the function:--
+----------------------
+function_name()
+
+we have two type in userdefined functions :--
+---------------------------------------------
+
+without parameters   :-- there will no parameters inside function
+-------------------------------------------------------
+>>>def function_name():
+	#block of code 
+call the function:--
+----------------------
+function_name()
+
+
+
+with parameters      :-- we can pass the parameters inside function 
+-----------------------------------------------------------------
+>>>def function_name(par1,par2---):
+	#block of code 
+call the function:--
+----------------------
+function_name(arg1,arg2---)
+
+
+we have 5 types :
+-------------------------
+positional arguments   :-- here the parameters will take the arguments which are in same position
+keyword arguments      :-- here we can change position of arguments 
+default arguments      :-- here we can assign value in functions declaration to a parameters 
+*arg                   :-- here we can use to send multiple values at a time 
+**kwarg                :-- here we can send more then one at a time but in dictionary format 
+
+
+
+
+
+parameter :-- the variable which can declare inside function declaration 
+		i.e. the place holder inside functions 
+argument :-- the values which can pass inside the function calling 
+
+
+
+
+
+
+anonymous    :-- map(),lambda(),filter(),reduce() 
