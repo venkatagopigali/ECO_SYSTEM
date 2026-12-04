@@ -1,0 +1,12 @@
+dict methods :-- 
+-----------------------
+values()   --> 
+keys()
+items()
+get()
+update()   :-- will used to modify the values in dict 
+copy()     :-- will used to copy the data into another dict
+clear()    :-- will remove all values in dict
+fromkeys() :-- will used to iterate the sequence as keys
+pop()      :-- will used to remove the values based on key
+popitem()  :-- will used to remove last keys and values in dict

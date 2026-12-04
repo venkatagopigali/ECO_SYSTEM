@@ -1,0 +1,37 @@
+dictionary :-- collection of elements 
+
+we can represent dict in {} or dict()
+>>>here the data will be in the format of {key:value}
+
+>>>key --> immutable ,values--> mutable
+>>>key --> will not allow duplicates, values--> allow duplicates
+>>>it is ordered collection
+>>>it is heterogeneous
+
+
+>>>we can access the data with keys 
+dict methods :--
+--------------------------
+values()     :-- will used to return the values from dictionary 
+keys()       :-- will used to return the keys from dictionary
+items()      :-- will used to return the keys and value in the format of tuple 
+get()        :-- will used to return the particular values based on key 
+update()     :-- will used to modify values 
+pop()
+popitem()
+copy()
+clear()
+fromkeys()
+
+
+
+
+
+
+
+
+
+
+
+
+

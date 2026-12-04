@@ -1,0 +1,18 @@
+functions :-- it reusable block of code 
+
+>>>reduce the time complexity
+>>>reduce the space complexity
+
+type of functions :--
+-------------------------------
+>>>predefined function / builtin functions :-- the function which developed by developers
+			>>>len(),min(),ma(),sum() etc---  
+>>>user defined functions  :-- the functions which will created by user
+
+		>>>def function_name():
+			#block of code 
+
+
+
+
+>>>anonymous functions 

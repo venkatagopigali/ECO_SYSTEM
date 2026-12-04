@@ -1,0 +1,56 @@
+tuple :-- collection of elements 
+>>>ordered collection
+>>>immutable 
+>>>allow duplicates 
+>>>it is heterogeneous collection 
+
+>>>we can represent tuple with () or tuple()
+
+>>>we can access the elements with indexing and slicing 
+
+methods :-- 
+---------------------
+index   :-- will used to find the index position of element  
+count   :-- will used to count a element how many times it is repeated 
+
+set :-- collection of elements 
+>>>unordered collection
+>>>it is mutable 
+>>>will not allow the duplicates 
+>>>it is heterogeneous collection
+
+>>>we can declare the set in set()
+
+>>>we can access the element by using for loop 
+
+
+set methods :--
+--------------------------------
+add()        :-- will used to add the element into set which is unique 
+pop()        :-- will used to remove the random element 
+remove()     :-- will used to remove the specific element 
+discard()    :-- will used to remove the specific element 
+clear()      :-- will used to remove the all elements in a set
+copy()       :-- will used to copy the all values into another set
+
+
+set operators :-- 
+-------------------------
+>>>union                (|)  :-- will return all elements from both sets
+				but will return only once which are duplicate 
+>>>intersection         (&)  :-- will used to return common values from both sets 
+>>>difference           (-)  :-- will return all values from set1 which are not common with set2
+>>>symetric_difference  (^)  :-- 
+
+
+
+
+
+
+
+
+
+
+
+
+
