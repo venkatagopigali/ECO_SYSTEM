@@ -1,0 +1,35 @@
+constructor :-- it is a automatically executed block of code
+
+	>>>def __init__(self):
+
+without parameters :-- we donot pass any parameters inside constructor
+>>>def __init__(self):
+
+with parameters :-- we can pass some parameters inside constructor 
+>>>def __init__(self,par1,par2----):
+
+
+variables :-- will used to store the memory location of data 
+--------------------------------------------------------
+global variable       :-- we can use a variable at any where in entire .py file 
+			>>>out side of class and outside function
+local variable        :-- we can use inside function or inside methods 
+			>>>we can declare inside methods or function
+class variable        :-- we can use anywhere inside class 
+			>>>inside class and outside methods
+			>>>we can access the class variable by using classname.variable_name;
+instance variable     :-- we can use in any method in side class
+			>>>we can declare inside methods by using self
+
+self  :-- will used to represent the current object 
+
+
+
+
+
+
+
+
+
+
+

@@ -44,11 +44,11 @@
 # d.popitem()
 # print(d)
 
-details=[]
-d={}
-l=["email",'name','phone','passoutyear']
-d=d.fromkeys(l,None)
-details.append(d)
-details[0]['email']="gopi@gmail.com"
-details[0]['name']='gopi'
-print(details)
+# details=[]
+# d={}
+# l=["email",'name','phone','passoutyear']
+# d=d.fromkeys(l,None)
+# details.append(d)
+# details[0]['email']="gopi@gmail.com"
+# details[0]['name']='gopi'
+# print(details)

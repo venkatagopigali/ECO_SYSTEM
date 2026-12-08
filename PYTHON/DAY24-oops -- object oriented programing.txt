@@ -1,0 +1,18 @@
+oops :-- object oriented programing :-- 
+-------------------------------------------
+
+>>>we can write the code in the format of class and object 
+>>>modularity 
+>>>reusable block of code 
+>>>we can provide the security 
+
+
+class :-- it is blue print for object or it is an architecture 
+
+>>>class class_name:
+	#block of code 
+
+
+object :-- it is an instance of class or the real-world entities 
+
+>>>object_name=class_name()
