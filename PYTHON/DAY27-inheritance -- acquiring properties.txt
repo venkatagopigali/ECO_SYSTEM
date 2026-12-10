@@ -1,0 +1,39 @@
+inheritance :-- acquiring properties from one class to another class
+
+single level  :-- here we have two classes one is parent class and child class
+
+
+class class_name1:
+	# block of code 
+class class_name2(class_name1):
+	# block of code 
+
+
+multi level   :-- here we have three classes grand parent,parent,child 
+
+class class_name1:
+	# block of code 
+class class_name2(class_name1):
+	# block of code 
+class class_name3(class_name2):
+	# block of code 
+
+
+multiple      :-- we have more then one parent class and single child class
+
+
+class class_name1:
+	# block of code 
+class class_name2:
+	# block of code 
+class class_name3(class_name1,class_name2):
+	# block of code 
+
+
+>>>MRO :-- method resulution order :-- will used to idetify the which class methods will excutes first
+>>>mro() or __mro__
+
+
+
+hierarchal 
+hybrid

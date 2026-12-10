@@ -1,0 +1,24 @@
+methods :-- it is nothing but a function which can declare inside class 
+
+>>>class calss_name:
+	def method_name(self):
+		# block of code 
+
+calling the method :--
+----------------------
+>>>obj_name.method_name()
+
+types of methods :--
+-----------------------------
+>>>instance methods  :-- we can use the a method in another class 
+			>>>def method_name(self)
+>>>class methods     :-- we can used to change the class variables 
+                           @classmethod 
+			>>>def method_name(cls):
+>>>static methods    :-- we cannot change values i.e. it is fixed method
+			   @staticmethod
+			>>>def method_name()
+
+
+
+
