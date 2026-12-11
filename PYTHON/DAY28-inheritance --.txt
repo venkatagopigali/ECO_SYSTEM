@@ -1,0 +1,28 @@
+inheritance :-- 
+
+single level
+multi level 
+multiple 
+heriracle   :-- here we have single parent class and more then one child classes 
+
+class class_name1:
+	# block of code 
+
+class class_name2(class_name1):
+	# block of code 
+
+class class_name3(class_name1):
+	# block of code 
+
+class class_name4(class_name1):
+	# block of code 
+
+hybrid   :--it is combination any two inheritences 
+
+
+
+
+
+
+
+
