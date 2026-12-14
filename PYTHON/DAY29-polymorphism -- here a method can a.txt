@@ -1,0 +1,23 @@
+polymorphism :-- here a method can acts as multiple ways 
+
+ducktyping              :-- here we will not give any priority to object, we will give priority to methods 
+method overloading      :-- here we have same method name but different parameters 
+method overriding       :-- will used remove previous and add the new logic . here the latest method will override the old methods
+operator overloading    :-- here we will change the operation of operator 
+
+
+dunder methods :--
+
+__add__()   -->    +
+__sub__()   -->    -
+__mul__()   -->    *
+__div__()   -->    / 
+__mod__()   -->    %
+__truediv__() --> //
+__pow__()    --> ** 
+__eq__()    
+__lt__()
+__le__()
+__ge__()
+__gt__()
+__ne__()

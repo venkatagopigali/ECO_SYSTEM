@@ -1,0 +1,40 @@
+Encapsulation :-- will used to bind  the methods and variable into a single class 
+
+we will used to provide the security to code 
+we will provide security to code by using access modifiers 
+
+public       :-- we access the data at anywhere in entire .py file 
+		>>> variablename
+protected    :-- we access the data in same class and its sub classes
+		>>> _variablename
+private      :-- we can access the same class only 
+		>>> __variablename
+
+
+
+name mangling :-- we can access the private variable outside of class 
+---------------------------------------
+classname._classname__variable;
+
+
+
+
+abstraction :-- will used to hide the unwanted data and display only necessary information 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
